@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+**/node_modules
+**/dist
+**/.angular
+**/bin
+**/obj
+**/TestResults
+**/coverage
+**/playwright-report
+**/test-results
+docs
