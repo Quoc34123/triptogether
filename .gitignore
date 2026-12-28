@@ -1,0 +1,35 @@
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+*.rsuser
+.vs/
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+npm-debug.log*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local secrets and generated state
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.Development.local.json
+*.pfx
+*.pem
+*.key
+*.log
